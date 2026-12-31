@@ -1,0 +1,111 @@
+{
+  "title": "OTCA KC-01 | Context propagation and span relationships",
+  "description": "Intermediate OTCA practice: repair W3C propagation, inspect span links and kinds, diagnose sampling and malformed context. 40-50 minutes.",
+  "details": {
+    "intro": {
+      "text": "intro.md"
+    },
+    "steps": [
+      {
+        "title": "Diagnose the disconnected trace",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      },
+      {
+        "title": "Repair W3C Trace Context",
+        "text": "step2/text.md",
+        "verify": "step2/verify.sh"
+      },
+      {
+        "title": "Tracestate, Baggage and attributes",
+        "text": "step3/text.md",
+        "verify": "step3/verify.sh"
+      },
+      {
+        "title": "Span links and span kinds",
+        "text": "step4/text.md",
+        "verify": "step4/verify.sh"
+      },
+      {
+        "title": "Faults and sampling flags",
+        "text": "step5/text.md",
+        "verify": "step5/verify.sh"
+      },
+      {
+        "title": "Knowledge check",
+        "text": "step6/text.md",
+        "verify": "step6/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    },
+    "assets": {
+      "host01": [
+        {
+          "file": "apply_solution.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "capture.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "collector.yaml",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "common.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "inspect_lab.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "lab.sh",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+x"
+        },
+        {
+          "file": "quiz.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "requirements.txt",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "service_a.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "service_b.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        },
+        {
+          "file": "setup.sh",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+x"
+        },
+        {
+          "file": "verify.py",
+          "target": "/opt/otca-kc01/",
+          "chmod": "+w"
+        }
+      ]
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
